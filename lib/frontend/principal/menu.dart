@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
+import 'package:mcs_android/frontend/principal/inicio.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'package:mcs_android/frontend/materias/EcDiferencial.dart';
@@ -27,9 +28,7 @@ class _MenuState extends State<Menu> {
   Widget _getScreenContent() {
     switch (_currentIndex) {
       case 0:
-        return const Center(
-          child: Icon(Icons.home, size: 70, color: Colors.grey),
-        );
+        return const CalendarioHome();
       case 1:
         return const Center(
           child: Icon(Icons.chat, size: 70, color: Colors.grey),
