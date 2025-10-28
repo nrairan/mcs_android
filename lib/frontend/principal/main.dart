@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-//import 'package:mcs/frontend/login/login.dart';
+import 'package:mcs_android/frontend/login/login.dart';
 import 'package:mcs_android/frontend/principal/menu.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
@@ -41,7 +41,7 @@ class _MCSState extends State<MCS> {
         colorSchemeSeed: Colors.greenAccent,
         useMaterial3: false,
       ),
-      home: Menu(onToggleTheme: _toggleTheme),
+      home: Login(onToggleTheme: _toggleTheme),
     );
   }
 }
