@@ -17,6 +17,10 @@ class Login extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Padding(
+              padding: const EdgeInsets.all(16.0),
+              child: Image.asset('assets/images/mcs_logo.png'),
+            ),
+            Padding(
               padding: EdgeInsets.symmetric(
                 horizontal: size.width * 0.1,
                 vertical: size.height * 0.05,
